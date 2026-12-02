@@ -1,0 +1,17 @@
+{
+  "name": "灰烬誓约同步器",
+  "icon": "icon.png",
+  "version": "1.1.2",
+  "description": "把灰烬誓约的存档导出到手机，或从手机导入到手环",
+  "author": "HazeNoTea",
+  "website": "https://hazenotea.github.io/HNT-PW/post/ashen-oath.html",
+  "entry": "plugin.wasm",
+  "wasi_version": 3,
+  "api_level": 4,
+  "permissions": [
+    "device",
+    "thirdpartyapp",
+    "interconnect",
+    "register_interconnect_recv"
+  ]
+}
